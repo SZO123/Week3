@@ -14,11 +14,11 @@ public class PayrollCalculator {
             bufferedReader.readLine();
             String employeeString;
             while((employeeString = bufferedReader.readLine()) != null) {
-                // split on the pipe
+               
                 String[] employeeArr = employeeString.split("\\|");
-                // create an employee object
+
                 Employee employee = new Employee(Integer.parseInt(employeeArr[0]), employeeArr[1], Double.parseDouble(employeeArr[2]), Double.parseDouble(employeeArr[3]));
-                // display the employee
+
                 System.out.printf("The employee %s with id %d pay is $%.2f\n", employee.getName(), employee.getEmployeeId(), employee.getGrossPay());
             }
             bufferedReader.close();
